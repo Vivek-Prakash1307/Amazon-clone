@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: amazon-clone-backend
+    env: docker
+    plan: free
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+    healthCheckPath: /health
